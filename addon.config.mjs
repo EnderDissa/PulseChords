@@ -1,0 +1,17 @@
+export default {
+  id: 'pulsechords',
+  directoryName: 'pulsechords',
+  name: 'PulseChords',
+  description: 'Добавляет аккорды над строками в штатном окне текста Яндекс Музыки.',
+  version: '0.5.0-beta.1',
+  author: 'EnderDissa',
+  image: '',
+  banner: '',
+  libraryLogo: '',
+  tags: ['lyrics', 'chords', 'music'],
+  dependencies: [],
+  allowedUrls: ['https://amdm.ru/search/', 'https://amdm.ru/akkordi/'],
+  supportedVersions: [],
+  cssScope: 'global',
+  requirements: { minHostApi: 1, capabilities: ['lifecycle-v1', 'async-start-v1'] },
+}
