@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.yarn/
+*.log
+*.zip
+.env*
+.DS_Store
+pulsesync.settings.json
+
